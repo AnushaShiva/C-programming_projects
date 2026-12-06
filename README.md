@@ -1,2 +1,18 @@
-# C-programming_projects
-A collection of beginner-friendly projects developed using the C programming language to improve programming fundamentals, logical thinking, problem-solving skills, and practical implementation through hands-on coding.
+# C Programming Projects
+
+A collection of C programming projects developed to practise programming fundamentals, improve logical thinking, and build problem-solving skills.
+
+## Topics Covered
+- Variables and Data Types
+- Operators
+- Conditional Statements
+- Loops
+- Functions
+- Arrays
+- Pointers
+
+## Projects
+1. Smart Electrical Calculator
+
+## Language
+- C
