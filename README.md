@@ -11,8 +11,5 @@ A collection of C programming projects developed to practise programming fundame
 - Arrays
 - Pointers
 
-## Projects
-1. Smart Electrical Calculator
-
 ## Language
 - C
